@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, "../frqncy/components/FramerBadge.tsx", "../wildslate/components/Main/02.01_PlatformDescription.tsx"  ],
   "exclude": ["node_modules"]
 }
